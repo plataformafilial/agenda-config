@@ -1,5 +1,5 @@
 {
-  "publishedAt": 1796124103617,
+  "publishedAt": 1796127224761,
   "productsData": {
     "inmap": {
       "etiquetasEmpresa": [
@@ -436,6 +436,11 @@
           "id": "1795702934053",
           "isFinal": false,
           "label": "IMPORTAÇÃO TESTE"
+        },
+        {
+          "id": "1796127207181",
+          "isFinal": false,
+          "label": "PÓS IMPLANTAÇÃO/IMPORTAÇÃO"
         }
       ],
       "minhasEtiquetas": [
