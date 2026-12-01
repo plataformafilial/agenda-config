@@ -1,5 +1,5 @@
 {
-  "publishedAt": 1796148037751,
+  "publishedAt": 1796151187340,
   "productsData": {
     "inmap": {
       "etiquetasEmpresa": [
@@ -655,6 +655,11 @@
           "id": "1795714625533",
           "isFinal": false,
           "label": "Pedro Opa"
+        },
+        {
+          "id": "1796151184283",
+          "isFinal": false,
+          "label": "TesteJoão"
         }
       ]
     }
