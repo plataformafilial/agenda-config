@@ -1,5 +1,5 @@
 {
-  "publishedAt": 1796128947638,
+  "publishedAt": 1796148037751,
   "productsData": {
     "inmap": {
       "etiquetasEmpresa": [
@@ -245,7 +245,7 @@
         {
           "id": "1795702259702",
           "isFinal": false,
-          "label": "PÓS IMPORTAÇÃO - IXC PROVEDOR"
+          "label": "PÓS IMPORTAÇÃO/IMPLANTAÇÃO - IXC PROVEDOR"
         },
         {
           "id": "1795702269183",
@@ -436,11 +436,6 @@
           "id": "1795702934053",
           "isFinal": false,
           "label": "IMPORTAÇÃO TESTE"
-        },
-        {
-          "id": "1796127207181",
-          "isFinal": false,
-          "label": "PÓS IMPLANTAÇÃO/IMPORTAÇÃO"
         },
         {
           "id": "1796128940933",
