@@ -1,5 +1,5 @@
 {
-  "publishedAt": 1795801612619,
+  "publishedAt": 1796124103617,
   "productsData": {
     "inmap": {
       "etiquetasEmpresa": [
@@ -511,6 +511,11 @@
           "id": "1795784457289",
           "isFinal": false,
           "label": "ACOMPANHAMENTO CLIENTE OPA"
+        },
+        {
+          "id": "1796124060818",
+          "isFinal": false,
+          "label": "VERIFICAÇÃO DE CLIENTE"
         }
       ]
     },
