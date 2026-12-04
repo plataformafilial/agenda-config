@@ -1,5 +1,5 @@
 {
-  "publishedAt": 1796242164553,
+  "publishedAt": 1796384794235,
   "productsData": {
     "ixcProvedor": {
       "etiquetasEmpresa": [
@@ -402,6 +402,11 @@
           "id": "1796124060818",
           "isFinal": false,
           "label": "VERIFICAÇÃO DE CLIENTE"
+        },
+        {
+          "id": "1796384791539",
+          "isFinal": false,
+          "label": "ATIVIDADES INTERNAS/GESTÃO"
         }
       ]
     }
